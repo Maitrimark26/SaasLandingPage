@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{
+/* background: linear-gradient(180deg, #0d1b2a, #000814); */
+background-color: rgb(9, 10, 37);
+  /* deep navy blue */
+}
